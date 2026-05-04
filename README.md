@@ -106,7 +106,7 @@ Social badges:
 Notes:
 - Email: marhaudevs@gmail.com
 
-Currently working on: improving my PS4 <> Discord integration, building CLI utilities (e.g., MineServer), and continuing to learn C++ and related tooling. 🚧
+Currently working on: improving my PS4 Discord integration, building CLI utilities (e.g., MineServer), and continuing to learn C++ and related tooling. 🚧
 
 
 
